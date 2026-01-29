@@ -1,0 +1,124 @@
+/* darkmood */
+.themr-toggle{
+    font-size: 20px;
+}
+
+:root{
+    --pages-color:#252525;
+    --identity-color:black;
+    --primary-color:white;
+    --secondery-color:#FFFFFF;
+    --dot-color:#C17E1F;
+    --word-color:#7f7f90;
+  
+
+}
+
+.box{
+    background-color: var(--idntity-color);
+    width: 300px;
+    height: 300px;
+    position: relative;
+    text-align: end;
+}
+.moon{
+    display: inline-block;
+}
+.sun{
+    display:none;
+}
+#toggle-btn:checked~.icons .moon{
+    display: none;
+}
+#toggle-btn:checked~.icons .sun{
+    display: inline-block;
+}
+
+/* #toggle-btn:checked~ .navbar{
+    background-color: var(--identity-color) !important;
+}
+#toggle-btn:checked~ .chefs{
+    background-color: var(--identity-color) !important;
+}
+#toggle-btn:checked~ .CONTACT{
+    background-color: var(--identity-color) !important;
+}
+#toggle-btn:checked~ .navbar-brand{
+  color: var(--primary-color) !important;
+} */
+
+
+
+
+body:has(#toggle-btn:checked) .chefs{
+    background: var(--pages-color);
+}
+body:has(#toggle-btn:checked) .CONTACT{
+    background: var(--pages-color);
+}
+
+    
+body:has(#toggle-btn:checked) .navbar {
+    background-color: var(--identity-color) !important;
+}
+body:has(#toggle-btn:checked) .navbar-brand{
+    color: var(--primary-color) !important;
+}
+body:has(#toggle-btn:checked) .navbar-brand::after{
+    color: var(--dot-color) !important;
+}
+
+body:has(#toggle-btn:checked) .collapse:hover:after{
+    color: var(--dot-color) !important;
+}
+body:has(#toggle-btn:checked).collapse{
+    color: var(--primary-color);
+}
+body:has(#toggle-btn:checked) .container h2 span{
+    color: var(--dot-color) !important;
+}
+body:has(#toggle-btn:checked) .form-group, .sun{
+    color: var(--secondery-color) !important;
+}
+body:has(#toggle-btn:checked) .container h2{
+    color: var(--primary-color) !important;
+}
+body:has(#toggle-btn:checked) .section-header span{
+    color: var(--dot-color);
+}
+
+body:has(#toggle-btn:checked) .section-header h2{
+    color: var(--primary-color) !important;
+}
+body:has(#toggle-btn:checked) .iconss{
+    background-color: var(--dot-color) !important;
+}
+body:has(#toggle-btn:checked) button{
+     background-color: var(--dot-color) !important;
+
+}
+body:has(#toggle-btn:checked) .chef-card{
+     background-color: var(--identity-color) !important;
+
+}
+
+
+body:has(#toggle-btn:checked) .chef-info h3{
+     color: var(--primary-color) !important;
+}
+
+body:has(#toggle-btn:checked) .chef-info p{
+     color: var(--word-color) !important;
+
+}
+
+body:has(#toggle-btn:checked) .navbar .nav-link{
+    color: var(--secondery-color);
+}
+
+body:has(#toggle-btn:checked) .navbar .nav-link::after{
+
+    background-color: var(--dot-color) !important;
+}
+
+
